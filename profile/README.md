@@ -16,4 +16,4 @@ We build infrastructure for managed funds on Solana: on-chain vaults where a man
 
 ### Find us
 
-[Website](https://starke.finance) · [X](https://x.com/StarkeFinance) · [Discord](https://discord.gg/Kwvx8hcZBx) · [contact@starke.finance](mailto:contact@starke.finance)
+[Website](https://starke.finance) · [X](https://x.com/StarkeFinance) · [Discord](https://discord.gg/starkefinance) · [contact@starke.finance](mailto:contact@starke.finance)
