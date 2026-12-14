@@ -24,6 +24,7 @@ Part of / Fixes: <!-- "Part of DEV-xxx"; "Fixes DEV-xxx" only when this PR compl
 | User-visible | | |
 | Rollback plan | | Required when accounts or layouts change |
 | Reviews needed | | Architecture / Verifier / Regulatory-Compliance |
+| Release steps | | `No`, or Yes with one step per item in Detail, items split by ` // `: `when: before-go` (before the PO's production go: data the deploy will act on) or `when: after-deploy` (a data repair or a check after the deploy); `what: <one sentence>`; `owner: <an agent or the PO>`; `read: <a root-step read (the word read, the command, the word expect, the exact output line) or a machine read the owner names>` |
 
 ## Test evidence
 <!-- Tests added, commands run, CI links. -->
@@ -38,5 +39,7 @@ Part of / Fixes: <!-- "Part of DEV-xxx"; "Fixes DEV-xxx" only when this PR compl
 <!-- Optional; expected on a Critical-class PR. Before asking for review, check your own diff against the gate's review procedure and severity rubric: list each finding you'd expect at a blocking severity and what you did (fixed in <sha>, or why not), or "none expected". Delete this section when it doesn't apply. -->
 
 ## Checklist
-- [ ] Breaking: the version bumped and the `breaking-change` label set
+<!-- Where an item offers answers (a | b), keep the one that's true, delete the others and check the box (`- [x] Breaking: no`), so an unchecked box always means something is still open. -->
+- [ ] Breaking: no | yes, the version bumped and the consumers named in the Impact table's Breaking for row
+<!-- Breaking: yes: the checks pass a break only for the consumers the Breaking for row names (no label is read); the quality gate accepts or blocks it. After changing that row, close and reopen the PR (or push): a body edit alone may start no run, so the checks may not see it until then. -->
 - [ ] Commits: `type: outcome` subjects, no card IDs or AI-attribution lines in a public or mirrored repo
