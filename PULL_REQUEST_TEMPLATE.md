@@ -29,6 +29,9 @@ Part of / Fixes: <!-- "Part of DEV-xxx"; "Fixes DEV-xxx" only when this PR compl
 ## Test evidence
 <!-- Tests added, commands run, CI links. -->
 
+## Public claims
+<!-- Optional. Each public claim this PR adds or changes in public or investor-facing copy (returns, APY, NAV, fees, fund composition, registration status, audits or certifications, legal entities, "regulated", "guaranteed"): one list item per claim, the claim as it reads, then its source (the API field, the on-chain account or the cited fund or legal document), as `- "<claim>": <source>`. A figure comes from its source, never rounded or made up for the copy. Delete this section when the PR makes no public claim. -->
+
 ## Decisions
 <!-- Optional. Decisions made while building this PR that aren't in the card or the spec: one line each, with who decided. Delete this section when there are none. -->
 
@@ -41,5 +44,5 @@ Part of / Fixes: <!-- "Part of DEV-xxx"; "Fixes DEV-xxx" only when this PR compl
 ## Checklist
 <!-- Where an item offers answers (a | b), keep the one that's true, delete the others and check the box (`- [x] Breaking: no`), so an unchecked box always means something is still open. -->
 - [ ] Breaking: no | yes, the version bumped and the consumers named in the Impact table's Breaking for row
-<!-- Breaking: yes: the checks pass a break only for the consumers the Breaking for row names (no label is read); the quality gate accepts or blocks it. After changing that row, close and reopen the PR (or push): a body edit alone may start no run, so the checks may not see it until then. -->
+<!-- Breaking: yes: the checks pass a break only for the consumers the Breaking for row names (no label is read); the quality gate accepts or blocks it. After changing that row, no human step is needed in any repo (no close and reopen, no push): the dispatcher re-runs a failed check that reads the body within a few minutes of the edit, and the re-run reads the body as it is now. -->
 - [ ] Commits: `type: outcome` subjects, no card IDs or AI-attribution lines in a public or mirrored repo
